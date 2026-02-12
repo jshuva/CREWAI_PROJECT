@@ -1,0 +1,23 @@
+[project]
+name = "market-research"
+version = "0.1.0"
+description = "Market Research Crew using CrewAI"
+authors = [
+    { name = "Antigravity", email = "antigravity@google.com" }
+]
+dependencies = [
+    "crewai",
+    "crewai[tools]",
+    "python-dotenv",
+    "pyyaml",
+    "langchain-google-genai"
+]
+readme = "README.md"
+requires-python = ">=3.10, <3.13"
+
+[project.scripts]
+market-research = "market_research.main:run"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

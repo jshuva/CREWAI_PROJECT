@@ -1,0 +1,26 @@
+research_task:
+  description: >
+    Research the company with the domain {company_domain}. 
+    Collect the following information:
+    - Company overview and mission.
+    - Key products and services.
+    - Target market and audience.
+    - Recent news and developments.
+    - Main competitors in the market.
+  expected_output: >
+    A detailed research document containing the company overview, products/services, 
+    target market, recent news, and a competitor list.
+  agent: researcher
+
+analysis_task:
+  description: >
+    Based on the research provided for {company_domain}, create a comprehensive 
+    strategic market research report. 
+    The report MUST include:
+    1. Executive Summary: A high-level overview of the findings.
+    2. SWOT Analysis: Strengths, Weaknesses, Opportunities, and Threats for the company.
+    3. Strategic Recommendations: Actionable steps the company could take to improve its market position.
+  expected_output: >
+    A complete Markdown report with Executive Summary, SWOT Analysis, and Strategic Recommendations.
+  agent: analyst
+  output_file: output/market_research_report.md
